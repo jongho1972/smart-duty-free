@@ -28,8 +28,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Pretendard",
-               "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   color: #111827;
   background: #fff;
   line-height: 1.55;
@@ -74,7 +73,7 @@ main { max-width: 960px; margin: 0 auto; padding: 18px 20px 20px; }
 }
 .batch-card[hidden] { display: none; }
 .batch-card textarea {
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-variant-numeric: tabular-nums;
   font-size: .92rem;
   line-height: 1.6;
   width: 100%;
@@ -421,7 +420,7 @@ tbody tr:last-child { border-bottom: none; }
 }
 /* SKU 컬럼: 모노스페이스 */
 .col-sku {
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-variant-numeric: tabular-nums;
   font-weight: 700;
   font-size: .88rem;
   white-space: nowrap;
@@ -435,7 +434,7 @@ tbody tr:last-child { border-bottom: none; }
 }
 /* REF.NO 컬럼: 모노스페이스 */
 .col-ref {
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-variant-numeric: tabular-nums;
   font-size: .85rem;
   white-space: nowrap;
   color: var(--slate-700);
@@ -644,3 +643,6 @@ footer.footnote a:hover { color: var(--navy-900); }
   .mall-btn { flex: 1; justify-content: center; padding: 8px 8px; }
 }
 .mall-toggle[hidden] { display: none; }
+
+/* 폼 요소도 본문 폰트(Pretendard)를 따르게 */
+button,input,select,textarea{font-family:inherit}
