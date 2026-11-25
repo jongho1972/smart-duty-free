@@ -6,14 +6,14 @@
   /* 항공편수·출국객수 대시보드와 동일 팔레트(네이비/슬레이트) */
   --navy-900: #0B2E5C;
   --navy-700: #13407F;
-  --blue-500: #1F6FEB;
+  --blue-500: #1D5FD1;
   --blue-025: #F4F7FB;
   --slate-700: #334155;
-  --slate-500: #64748B;
+  --slate-500: #5A6B82;
   --slate-400: #94A3B8;
   --slate-200: #CBD5E1;
-  --slate-100: #E5EAF0;
-  --line: #E5EAF0;
+  --slate-100: #E4E9F0;
+  --line: #E4E9F0;
 
   /* 타입 스케일(모듈러) — 컴포넌트는 토큰만 참조 */
   --fs-caption: 0.8rem;   /* 라벨·힌트·note·footer */
@@ -29,15 +29,14 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  color: #111827;
-  background: #fff;
+  color: #0D1B2E;
+  background: #F7F8FA;
   line-height: 1.55;
   letter-spacing: -0.011em;
 }
 
 /* ---------- header ---------- */
 .hero {
-  background: #fff;
   padding: 40px 20px 6px;
 }
 .hero-inner { max-width: 960px; margin: 0 auto; }
@@ -45,7 +44,7 @@ body {
   letter-spacing: .2em;
   font-weight: 700;
   font-size: .7rem;
-  color: var(--slate-400);
+  color: var(--slate-500);
   margin: 0 0 10px;
   text-transform: uppercase;
 }
@@ -91,7 +90,7 @@ main { max-width: 960px; margin: 0 auto; padding: 18px 20px 20px; }
 .batch-card textarea:focus {
   outline: none;
   border-color: var(--blue-500);
-  box-shadow: 0 0 0 3px rgba(31, 111, 235, .15);
+  box-shadow: 0 0 0 3px rgba(29, 95, 209, .15);
 }
 #batch-btn {
   position: relative;
@@ -143,7 +142,7 @@ main { max-width: 960px; margin: 0 auto; padding: 18px 20px 20px; }
   font-weight: 700;
   color: var(--slate-700);
 }
-.field-desc { font-size: var(--fs-caption); color: var(--slate-400); margin: 0; }
+.field-desc { font-size: var(--fs-caption); color: var(--slate-500); margin: 0; }
 .spinner {
   display: none;
   position: absolute;
@@ -207,7 +206,7 @@ body.loading .btn-label { visibility: hidden; }
   background: none;
   border: none;
   font-size: 1.1rem;
-  color: var(--slate-400);
+  color: var(--slate-500);
   cursor: pointer;
   line-height: 1;
   padding: 4px;
@@ -223,7 +222,7 @@ body.loading .btn-label { visibility: hidden; }
 .cred-badge {
   font-weight: 600;
   font-size: .72rem;
-  color: var(--slate-400);
+  color: var(--slate-500);
   background: var(--slate-100);
   border-radius: 4px;
   padding: 1px 6px;
@@ -277,7 +276,7 @@ body.loading .btn-label { visibility: hidden; }
 }
 .cred-note {
   font-size: .72rem;
-  color: var(--slate-400);
+  color: var(--slate-500);
   margin: 0;
 }
 #cred-relogin-btn {
@@ -413,7 +412,7 @@ tbody tr:last-child { border-bottom: none; }
 
 /* 번호 컬럼 */
 .col-num {
-  color: var(--slate-400);
+  color: var(--slate-500);
   font-size: .8rem;
   width: 36px;
   text-align: center;
@@ -464,7 +463,7 @@ tbody tr:last-child { border-bottom: none; }
 .icon-link:last-child { margin-right: 0; }
 .icon-link:hover { background: var(--blue-025); border-color: var(--blue-500); }
 
-.na { color: var(--slate-400); }
+.na { color: var(--slate-500); }
 .na.err { color: #99202a; font-weight: 600; cursor: help; }
 
 /* 신라 열세 강조: 경쟁사 할인율이 신라보다 높은 셀 */
@@ -524,7 +523,7 @@ tbody tr:last-child { border-bottom: none; }
 .login-hint {
   font-size: .72rem;
   font-weight: 700;
-  color: var(--slate-400);
+  color: var(--slate-500);
   white-space: nowrap;
   cursor: help;
 }
@@ -561,7 +560,7 @@ footer.footnote .credit {
   margin-top: 20px;
   padding-top: 14px;
   border-top: 1px solid var(--slate-100);
-  color: var(--slate-400);
+  color: var(--slate-500);
   font-size: 0.7rem;
   text-align: center;
   letter-spacing: 0.02em;
@@ -605,7 +604,7 @@ footer.footnote a:hover { color: var(--navy-900); }
   display: inline-flex;
   margin: 0;
   background: var(--slate-050, #EEF2F6);
-  border: 1px solid var(--slate-100, #E5EAF0);
+  border: 1px solid var(--slate-100, #E4E9F0);
   border-radius: 8px;
   padding: 3px;
   gap: 2px;
@@ -620,7 +619,7 @@ footer.footnote a:hover { color: var(--navy-900); }
   font-weight: 600;
   font-family: inherit;
   background: transparent;
-  color: var(--slate-500, #64748B);
+  color: var(--slate-500, #5A6B82);
   border: none;
   cursor: pointer;
   white-space: nowrap;
@@ -634,7 +633,7 @@ footer.footnote a:hover { color: var(--navy-900); }
 }
 .mall-note {
   font-size: 0.78rem;
-  color: var(--slate-500, #64748B);
+  color: var(--slate-500, #5A6B82);
   margin: -4px 0 10px;
   text-align: right;
 }
