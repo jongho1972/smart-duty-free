@@ -105,7 +105,7 @@ SKU·REF.NO가 언어 공통이라 같은 상품이 몰만 바뀌어 잡힌다. 
 - 롯데는 사이트가 정확한 원화를 제공 → 그대로 사용.
 - 신라·신세계는 달러 판매가만 → 롯데가 제공한 환율로 환산(추정, UI에 `≈` 표기).
 
-## 배포 메모 (미배포)
+## 배포 메모
 
-- VPS 배포 시 Playwright Chromium(ARM) 설치 필요(`playwright install chromium --with-deps`). 컨테이너 이미지가 커지므로(`mcr.microsoft.com/playwright` 베이스 권장) 신세계 조회 비중을 고려해 결정.
+- 운영: VPS `dfprice.jhawk.kr`, 배포 절차는 `vps-deploy` 스킬
 - 외부 사이트 구조에 의존하므로 셀렉터/엔드포인트 변경 시 깨질 수 있음 → 파서는 사이트별로 격리되어 한 곳이 실패해도 나머지는 표시됨(`errors` 필드).
